@@ -1,0 +1,63 @@
+{
+  "$schema": "https://raw.githubusercontent.com/mindattic/MindAttic.Agency/main/shared/brochure/brochure.schema.json",
+  "name": "Incognito",
+  "kind": "game",
+  "tagline": "Walk the rain-slick street. Don't meet their eyes.",
+  "summary": "A Unity 6 rebuild of Incognito, a 2013 GameMaker point-and-click stealth prototype: a Shadowrun-flavoured cyberpunk street, a camera held deliberately close, a cursor that is also your character's eye, and a typed hacking console.",
+  "pitchTitle": "Stealth without a single crate to hide behind",
+  "pitch": [
+    "Incognito has no cover mechanic. Suspicion rises when you get close to someone and when your eyes meet theirs, and it falls when you look away. Getting through the street means reading people, choosing where to look, and knowing when to keep walking.",
+    "It frames the world the way a film would, not an adventure game. Instead of centring the player, the camera pins near the screen edge opposite the way you are facing, so there is always room ahead and the shot feels close. The mouse cursor is your character's own eye: the pupil tracks it with a damped parallax, blinks on its own, and changes with what you are about to do, from look to talk to aim.",
+    "Press Q and the street becomes a network. Click an NPC to hack it, then type into the console: `list` what is nearby, `reboot` a camera, `overwrite` a target. The rebuild keeps every room and mechanic of the 2013 original, with its art, sound, music and fonts, and fixes only what was plainly broken."
+  ],
+  "audience": [
+    { "title": "Cyberpunk and Shadowrun fans", "text": "A moody city street, rain and flickering lampposts, and a decker's console you actually type into." },
+    { "title": "Point-and-click players", "text": "Look at and talk to everyone and everything; descriptions type out right where you click." },
+    { "title": "Stealth fans tired of crates", "text": "Social stealth driven by distance, eye contact and where you look, not by hiding behind objects." },
+    { "title": "Unity developers", "text": "A finished example of an engine-free tested Core, data-driven NPCs and rooms, and an online scene on a shared multiplayer kit." }
+  ],
+  "features": [
+    { "title": "Social suspicion", "text": "Every NPC's suspicion is a live percentage driven by distance, mutual facing and whether you are looking down." },
+    { "title": "The close camera", "text": "The view leads in your facing direction, swings over on a turn, pans vertically with the mouse and stays inside the room." },
+    { "title": "An eye for a cursor", "text": "A damped-parallax pupil, a randomised blink, and a cursor icon for each mode: look, talk, pointer and aim." },
+    { "title": "Look and talk", "text": "The mouse wheel toggles the two. Look types a description at the click; talk walks the NPC over to you." },
+    { "title": "Hacking console", "text": "Q switches to the network view; click an NPC to hack it and type `help`, `list`, `reboot <id>`, `overwrite <id>` or `clear`." },
+    { "title": "A sidearm with weight", "text": "Draw and holster with Z, aim with the arm pivoting toward the cursor, and fire a shot that shoves whoever it hits." },
+    { "title": "Movement that feels alive", "text": "A triangle-wave walk bob and arm swing, footsteps on each step, a sprint that ramps to double speed and a whoosh on turning." },
+    { "title": "Rooms with atmosphere", "text": "Bleecher Street, 2nd Avenue and the shop: rain, flickering lampposts, clickable props, the intro poem and each room's own music." },
+    { "title": "Online-ready", "text": "A separate online scene where every player walks one street together under one server authority, beside the untouched local game." }
+  ],
+  "stepsTitle": "Getting through the street",
+  "steps": [
+    { "title": "Walk", "text": "A and D move you, Shift sprints; the camera keeps the street ahead of you in frame." },
+    { "title": "Watch where you look", "text": "Meet an NPC's eyes up close and their suspicion climbs; look away and it eases." },
+    { "title": "Talk, look, or hack", "text": "Read descriptions, call people over, or switch to the console and take over the street's machines." },
+    { "title": "Move on", "text": "Doors and side exits carry you into the next room, entering on the side you came from." }
+  ],
+  "quickstart": {
+    "title": "Build and play it",
+    "text": "Needs Windows, Unity 6000.4.3f1 and the MindAttic Unity kit (Unity.Shared, MindAttic.Media.Capture, Unity.Multiplayer, MindAttic.Components) cloned beside the repo.",
+    "lang": "powershell",
+    "code": "git clone https://github.com/mindattic/Unity.Rea.Incognito.git\ncd Unity.Rea.Incognito\npowershell -File tools/build.ps1\npowershell -File play.ps1 -Sound"
+  },
+  "stack": ["Unity 6", "C#", "URP", "Input System", "UI Toolkit", "NUnit"],
+  "ecosystem": {
+    "text": [
+      "Incognito is one of MindAttic's Unity.Rea games: faithful Unity 6 resurrections of older prototypes, rebuilt with an engine-free tested Core, content as validated data and rooms composed in code, keeping the original's play and fixing only its bugs.",
+      "It builds on the shared MindAttic Unity kit for profiles, capture, UI widgets and online play."
+    ],
+    "related": [
+      { "name": "Unity.Multiplayer", "text": "Host, join, lobby and reconnects" },
+      { "name": "Unity.Shared", "text": "Profiles, settings and headless launches" },
+      { "name": "MindAttic.Components", "text": "Shared UI widgets" },
+      { "name": "Unity.Rea.QuickDuel", "text": "Another 2013 GameMaker game, rebuilt" }
+    ]
+  },
+  "status": {
+    "stage": "Complete",
+    "headline": "Feature-complete port; confirming the Release build",
+    "text": "Every room and mechanic of the original is rebuilt, from the title through Bleecher Street, 2nd Avenue and the shop, and a scripted parity tour plays the whole game. The last step is a deployed Windows Release player played end to end.",
+    "milestone": "A faithful, playable Windows Release build: title, the rooms, NPC conversations, doors and the console, through the last room."
+  },
+  "callToAction": "Step out into the rain"
+}
