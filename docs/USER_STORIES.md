@@ -102,10 +102,10 @@ _Nothing recorded yet._
 | U.INC-T61 | 2026-11-24 | chore | closed | Unity.Rea.Incognito: manifest, PlayMode test asmdef, ParityTourPlayTests.cs using, README, docs and tools/verify-parity.ps1 use MindAttic.Media.Capture; compiles | 93a2818 |
 | U.INC-T62 | 2026-11-26 | feature | open | Unity.Rea.Incognito: adopt (or confirm) the shared run menu over deploy-lib.ps1 Publish-Unity, run Redeploy, and confirm the Development (Debug) and Release Windows players land and start at R:\MindAttic\Apps\Unity.Rea.Incognito\Debug and \Release; repoint anything in the repo still naming an old build path. Outcome: both players exist under R: and launch | — |
 | U.INC-T63 | 2026-11-27 | feature | open | Confirmed bugs fixed and a recorded Release play-through that matches the original | — |
-| U.INC-T64 | 2026-11-27 | feature | open | Fix every confirmed bug without changing gameplay | — |
+| U.INC-T64 | 2026-11-27 | feature | open | Every confirmed bug fixed without changing the original gameplay | — |
 | U.INC-T65 | 2026-11-27 | feature | open | The deployed Release player played start to finish against RECONSTRUCTION | — |
-| U.INC-T66 | 2026-11-27 | feature | open | Players deployed on R: and the owner sign-off | — |
-| U.INC-T67 | 2026-11-27 | feature | open | Debug and Release players deploy to R:\MindAttic\Apps and launch | — |
+| U.INC-T66 | 2026-11-27 | feature | open | Installed Windows players and the owner's sign-off | — |
+| U.INC-T67 | 2026-11-27 | feature | open | Debug and Release Windows players install through the shared run menu and launch | — |
 | U.INC-T68 | 2026-11-27 | feature | open | The owner plays the Release player end to end | — |
 | U.INC-T69 | 2026-11-27 | chore | open | Play the Release player from R:\MindAttic\Apps\Unity.Rea.Incognito\Release start to finish (title, every room, NPCs, doors and the console, to the last room) against docs/RECONSTRUCTION.md, record the run and its evidence in RECONSTRUCTION.md, and file a fix task under Port bug fixes for each gap | — |
 | U.INC-T70 | 2026-11-27 | chore | open | OWNER ACTION, not for agents: play the Release player from R:\MindAttic\Apps\Unity.Rea.Incognito\Release end to end (title, every room, NPCs, doors and the console, to the last room) and sign off the faithful-port milestone, or file what is wrong | — |
@@ -126,9 +126,9 @@ _Nothing recorded yet._
 | U.INC-T85 | 2026-11-30 | feature | closed | Online-ready play and the end-to-end checks | built: MAT-T360 spec |
 | U.INC-T86 | 2026-11-30 | feature | closed | The shared Unity.Multiplayer kit beside local play | built: MAT-T360 spec |
 | U.INC-T87 | 2026-11-30 | feature | closed | Scripted end-to-end runs and headless launch | built: MAT-T360 spec |
-| U.INC-T88 | 2026-11-30 | feature | open | Online play, already built (the Online scene (-online / play.ps1 -Online) on the shared Unity.Multiplayer kit beside untouched local play), proven between two machines and released as 1.1 | — |
+| U.INC-T88 | 2026-11-30 | feature | open | Online play, already built on the shared Unity.Multiplayer kit beside untouched local play, proven between two machines and released as 1.1 | — |
 | U.INC-T89 | 2026-11-30 | feature | open | A host and a joining player on two machines play a full session by the original's rules | — |
 | U.INC-T90 | 2026-11-30 | feature | open | As a player, I host the Release player on one PC and a friend joins from another, so we play Incognito together online. Acceptance: given two Windows Release players on different machines, when one hosts and the other joins, then both stay in the same game state through a full session; each gap found is filed as a fix task under this feature. | — |
 | U.INC-T91 | 2026-11-30 | feature | open | As the owner, an online session plays by exactly the rules of local play, so the port stays faithful online. Acceptance: given the same inputs, when played locally and online, then outcomes match docs/RECONSTRUCTION.md; any difference is a bug, recorded and filed as a fix task. | — |
 | U.INC-T92 | 2026-11-30 | feature | open | Fit and finish, docs current, players redeployed to R:, owner sign-off of the finished product | — |
-| U.INC-T93 | 2026-11-30 | feature | open | As the owner, the 1.1 players are redeployed to R:\MindAttic\Apps\Unity.Rea.Incognito, docs/overview.md, BIBLE and RECONSTRUCTION describe the online mode as verified, and I sign off the finished product. Acceptance: given the redeployed Release player, when the owner plays local and online sessions, then the owner signs off or files what is wrong (owner action for the sign-off). | — |
+| U.INC-T93 | 2026-11-30 | feature | open | As the owner, the 1.1 players are reinstalled, the docs describe the online mode as verified, and I sign off the finished product. Acceptance: given the reinstalled Release player, when the owner plays local and online sessions, then the owner signs off or files what is wrong (owner action for the sign-off). | — |

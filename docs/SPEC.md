@@ -1,4 +1,4 @@
-﻿---
+---
 layer: spec
 status: living
 ---
@@ -10,9 +10,10 @@ status: living
 > in the tree. `docs/RELEASE.md` says which part of this the current milestone delivers.
 
 ## 1. Product definition
+A **product** in `docs/ECOSYSTEM.md` (Games): a Unity.Rea faithful port; owner rule: fix bugs only, never change the gameplay.
 A Unity 6 rebuild of the owner's GameMaker 8 *Incognito* (2013): a 2D side-on point-and-click stealth adventure with a close camera, an eyeball cursor, NPC suspicion, a hacking console and a pistol.
 
-The finished product is the original game, faithfully reproduced (fix bugs only, never change the gameplay), shipped as Windows players on R:, with its online-ready mode proven between two machines.
+The finished product is the original game, faithfully reproduced (fix bugs only, never change the gameplay), shipped as Installed Windows players, with its online-ready mode proven between two machines.
 
 ## 2. Scope boundary
 ### 2.1 In the product
@@ -22,7 +23,7 @@ The finished product is the original game, faithfully reproduced (fix bugs only,
 - The pistol: equip, aim, fire
 - The original rooms with their art, audio and fonts
 - Online play on the shared Unity.Multiplayer kit beside local play
-- Windows players on R:, headless launch for tooling
+- Installed Windows players, headless launch for tooling
 
 ### 2.2 Never in the product
 A request that lands here is closed wont-do, not filed as proposed.
@@ -166,22 +167,22 @@ Scripted end-to-end runs and headless launch
 ### E5. Faithful port — U.INC-T63 — MS-86
 Confirmed bugs fixed and a recorded Release play-through that matches the original
 
-#### F5.1 Port bug fixes — U.INC-T64 — MS-86
+#### F5.1 Faithful play without bugs — U.INC-T64 — MS-86
 Fix every confirmed bug without changing gameplay
 
 - **S5.1.1 Exhaustive bughunt** — U.INC-T59 — MS-86 (task)
-  Hunt Unity.Rea.Incognito for real bugs (rooms, input, saves, edge cases) against docs/RECONSTRUCTION.md and fix every confirmed one without changing gameplay (owner rule: fix bugs only); any fix too big for this session goes to its own fix task under Port bug fixes
+  Hunt Unity.Rea.Incognito for real bugs (rooms, input, saves, edge cases) against docs/RECONSTRUCTION.md and fix every confirmed one without changing gameplay (owner rule: fix bugs only); any fix too big for this session goes to its own fix task under Faithful play without bugs
 
 #### F5.2 Release play-through — U.INC-T65 — MS-86
 The deployed Release player played start to finish against RECONSTRUCTION
 
 - **S5.2.1 Release play-through** — U.INC-T69 — MS-86 (task)
-  Play the Release player from R:\MindAttic\Apps\Unity.Rea.Incognito\Release start to finish (title, every room, NPCs, doors and the console, to the last room) against docs/RECONSTRUCTION.md, record the run and its evidence in RECONSTRUCTION.md, and file a fix task under Port bug fixes for each gap
+  Play the Release player from R:\MindAttic\Apps\Unity.Rea.Incognito\Release start to finish (title, every room, NPCs, doors and the console, to the last room) against docs/RECONSTRUCTION.md, record the run and its evidence in RECONSTRUCTION.md, and file a fix task under Faithful play without bugs for each gap
 
 ### E6. Windows release — U.INC-T66 — MS-86
 Players deployed on R: and the owner sign-off
 
-#### F6.1 Players on R: — U.INC-T67 — MS-86
+#### F6.1 Installed Windows players — U.INC-T67 — MS-86
 Debug and Release players deploy to R:\MindAttic\Apps and launch
 
 - **S6.1.1 Unity.Rea.Incognito on R:** — U.INC-T62 — MS-86 (task)
@@ -214,14 +215,15 @@ Fit and finish, docs current, players redeployed to R:, owner sign-off of the fi
 Windows only. The original 1920 by 1080 reference frame, letterboxed on other ratios. No accounts, no secrets.
 
 ## 6. Interfaces and dependencies
+- Platform repos used, by concern (`docs/ECOSYSTEM.md` §2.1): engine kits: Unity.Shared (profiles, settings, headless mode) and Unity.Multiplayer (online host and join); shipping: the shared run menu. Installed players require Unity.Shared's stable package (MAU-T25); online play requires Unity.Multiplayer release 3 (UM-T98).
 Unity 6 with URP and the Input System; com.mindattic.unity.shared; Unity.Multiplayer and MindAttic Components (online); com.mindattic.media.capture (parity screenshots); the shared run menu to deploy to R:. Nothing consumes it.
 
 ## 7. Release sequence
-1. **MS-86 — faithful playable port** (active, `docs/RELEASE.md`): U.INC-T63 Faithful port (900), U.INC-T66 Windows release (800). Bugs fixed, a recorded Release play-through, Windows players on R:, the owner's sign-off.
+1. **MS-86 — faithful playable port** (active, `docs/RELEASE.md`): U.INC-T63 Faithful port (900), U.INC-T66 Windows release (800). Bugs fixed, a recorded Release play-through, Installed Windows players, the owner's sign-off.
 2. **MS-141 — Unity.Rea.Incognito 1.1: online play verified** (planned, the finished product): U.INC-T88 Online play verified (700), ending with polish and release (U.INC-T92, 780). When it is reached, the product is finished.
 
 ## 8. Change log
 | Date | Change to scope | Ticket |
 |---|---|---|
 | 2026-11-30 | Specification written from the BIBLE, RECONSTRUCTION, charter, code and ticket history. Every built story is a closed ticket under a built epic. The one unbuilt capability the docs describe, the online mode (built, never proven between two machines), became planned milestone MS-141. For the owner: confirm that verifying online play is the right finish line. | MAT-T380 |
-
+| 2026-11-30 | MAT-T462 source-to-sea pass: 2 renamed (renamed to capabilities (features named for an install path or an activity), summaries stripped of paths, scripts and class names), 0 buckets dissolved, 7 requires added (2 cross-repo to the Unity platform kits), 0 platform re-points (the game already uses the owner kits; links make the order explicit) | MAT-T473 |
