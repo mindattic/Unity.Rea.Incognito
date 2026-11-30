@@ -11,6 +11,10 @@ Every room and mechanic of the original is rebuilt: the title, Bleecher Street (
 Avenue (street01) and the shop, with the original's art, sounds, music and fonts. There is no
 public build; build it from source with the Quick start below.
 
+## Scope
+
+The complete product, every epic, feature and story built or still to come, is written down in [SPEC.md](SPEC.md): the faithful port is built, MS-86 (the current finish line in [RELEASE.md](RELEASE.md)) deploys and signs it off, and MS-141 proves its online mode between two machines, which finishes the product. Changes to gameplay are never in scope: fix bugs only.
+
 ## Why
 
 The original prototype (GameMaker 8, 2013) tried a few things worth rebuilding properly:
