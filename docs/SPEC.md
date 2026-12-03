@@ -177,22 +177,22 @@ Fix every confirmed bug without changing gameplay
 The deployed Release player played start to finish against RECONSTRUCTION
 
 - **S5.2.1 Release play-through** — U.INC-T69 — MS-86 (task)
-  Play the Release player from R:\MindAttic\Apps\Unity.Rea.Incognito\Release start to finish (title, every room, NPCs, doors and the console, to the last room) against docs/RECONSTRUCTION.md, record the run and its evidence in RECONSTRUCTION.md, and file a fix task under Faithful play without bugs for each gap
+  Play the Release player from <Release folder>\Unity.Rea.Incognito start to finish (title, every room, NPCs, doors and the console, to the last room) against docs/RECONSTRUCTION.md, record the run and its evidence in RECONSTRUCTION.md, and file a fix task under Faithful play without bugs for each gap
 
 ### E6. Windows release — U.INC-T66 — MS-86
-Players deployed on R: and the owner sign-off
+Release player deployed and the owner sign-off
 
 #### F6.1 Installed Windows players — U.INC-T67 — MS-86
-Debug and Release players deploy to R:\MindAttic\Apps and launch
+The Release player deploys to the Release folder and launches
 
-- **S6.1.1 Unity.Rea.Incognito on R:** — U.INC-T62 — MS-86 (task)
-  Unity.Rea.Incognito: adopt (or confirm) the shared run menu over deploy-lib.ps1 Publish-Unity, run Redeploy, and confirm the Development (Debug) and Release Windows players land and start at R:\MindAttic\Apps\Unity.Rea.Incognito\Debug and \Release; repoint anything in the repo still naming an old build path. Outcome: both players exist under R: and launch
+- **S6.1.1 Unity.Rea.Incognito deployed** — U.INC-T62 — MS-86 (task)
+  Unity.Rea.Incognito: adopt (or confirm) the shared run menu over deploy-lib.ps1 Publish-Unity, run Redeploy, and confirm the Release Windows player lands and starts at <Release folder>\Unity.Rea.Incognito; repoint anything in the repo still naming an old build path. Outcome: the Release player exists there and launches
 
 #### F6.2 Owner sign-off — U.INC-T68 — MS-86
 The owner plays the Release player end to end
 
 - **S6.2.1 Owner plays Release** — U.INC-T70 — MS-86 (task)
-  OWNER ACTION, not for agents: play the Release player from R:\MindAttic\Apps\Unity.Rea.Incognito\Release end to end (title, every room, NPCs, doors and the console, to the last room) and sign off the faithful-port milestone, or file what is wrong
+  OWNER ACTION, not for agents: play the Release player from <Release folder>\Unity.Rea.Incognito end to end (title, every room, NPCs, doors and the console, to the last room) and sign off the faithful-port milestone, or file what is wrong
 
 ### E7. Online play verified — U.INC-T88 — MS-141
 Online play, already built (the Online scene (-online / play.ps1 -Online) on the shared Unity.Multiplayer kit beside untouched local play), proven between two machines and released as 1.1
@@ -206,17 +206,17 @@ A host and a joining player on two machines play a full session by the original'
   As the owner, an online session plays by exactly the rules of local play, so the port stays faithful online. Acceptance: given the same inputs, when played locally and online, then outcomes match docs/RECONSTRUCTION.md; any difference is a bug, recorded and filed as a fix task.
 
 #### F7.2 Polish and release 1.1 — U.INC-T92 — MS-141
-Fit and finish, docs current, players redeployed to R:, owner sign-off of the finished product
+Fit and finish, docs current, Release player redeployed, owner sign-off of the finished product
 
 - **S7.2.1 Redeploy, docs current, sign-off** — U.INC-T93 — MS-141 (after U.INC-T91)
-  As the owner, the 1.1 players are redeployed to R:\MindAttic\Apps\Unity.Rea.Incognito, docs/overview.md, BIBLE and RECONSTRUCTION describe the online mode as verified, and I sign off the finished product. Acceptance: given the redeployed Release player, when the owner plays local and online sessions, then the owner signs off or files what is wrong (owner action for the sign-off).
+  As the owner, the 1.1 Release player is redeployed to <Release folder>\Unity.Rea.Incognito, docs/overview.md, BIBLE and RECONSTRUCTION describe the online mode as verified, and I sign off the finished product. Acceptance: given the redeployed Release player, when the owner plays local and online sessions, then the owner signs off or files what is wrong (owner action for the sign-off).
 
 ## 5. Non-functional requirements
 Windows only. The original 1920 by 1080 reference frame, letterboxed on other ratios. No accounts, no secrets.
 
 ## 6. Interfaces and dependencies
 - Platform repos used, by concern (`docs/ECOSYSTEM.md` §2.1): engine kits: Unity.Shared (profiles, settings, headless mode) and Unity.Multiplayer (online host and join); shipping: the shared run menu. Installed players require Unity.Shared's stable package (MAU-T25); online play requires Unity.Multiplayer release 3 (UM-T98).
-Unity 6 with URP and the Input System; com.mindattic.unity.shared; Unity.Multiplayer and MindAttic Components (online); com.mindattic.media.capture (parity screenshots); the shared run menu to deploy to R:. Nothing consumes it.
+Unity 6 with URP and the Input System; com.mindattic.unity.shared; Unity.Multiplayer and MindAttic Components (online); com.mindattic.media.capture (parity screenshots); the shared run menu to deploy to the Release folder. Nothing consumes it.
 
 ## 7. Release sequence
 1. **MS-86 — faithful playable port** (active, `docs/RELEASE.md`): U.INC-T63 Faithful port (900), U.INC-T66 Windows release (800). Bugs fixed, a recorded Release play-through, Installed Windows players, the owner's sign-off.
