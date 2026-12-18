@@ -39,7 +39,7 @@ namespace Incognito.Controls
 
         private void Update()
         {
-            Current = Poll();
+            Current = World.TourMode.Active ? World.TourMode.Next(Poll()) : Poll();
         }
 
         /// <summary>

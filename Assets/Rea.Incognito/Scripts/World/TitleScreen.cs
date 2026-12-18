@@ -33,7 +33,7 @@ namespace Incognito.World
         {
             // obj_titlescreen's Create (and obj_startup's before it): "Setup Screen Ratio", then
             // window_set_fullscreen(true) — the letterboxing itself is GameDisplay's, every frame.
-            GameDisplay.EnterFullscreen();
+            if (!TourMode.Active) GameDisplay.EnterFullscreen();
             MusicPlayer.Play(music, musicVolume);
 
             // --headless (U.INC-T54): nobody can press a key at the title, so go straight into the first room.
@@ -51,6 +51,7 @@ namespace Incognito.World
         public void StartGame()
         {
             started = true;
+            GameSfx.PlayStart();
             RoomTransition.Request(firstRoom, RoomEntrance.Right, 0f, PlayerLocomotionState.FacingDirection.Left);
             SceneManager.LoadScene(firstRoom);
         }
