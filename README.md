@@ -2,7 +2,7 @@
 # Unity.Rea.Incognito
 
 <!-- mindattic:showcase -->
-**[&#9654; Watch the tour and see screenshots on mindattic.com](https://mindattic.com/projects/unity-rea-incognito/)**
+[![Unity.Rea.Incognito tour](https://mindattic.com/projects/unity-rea-incognito/shots/unity-rea-incognito-shot-00.jpg)](https://mindattic.com/projects/unity-rea-incognito/)
 <!-- /mindattic:showcase -->
 
 Reverse-engineered rebuild in Unity 6 of Incognito, a 2013 GameMaker point-and-click stealth prototype: a close, intimate camera, eyeball-tracking cursor, and a Shadowrun-flavored hacking console.
