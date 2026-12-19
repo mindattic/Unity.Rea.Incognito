@@ -1,6 +1,10 @@
 <!-- mindattic:readme-pointer v1 | Generated from MindAttic.Agency/shared/readme-pointer (MAT-T355). The documentation lives on the MindAttic wiki; this repo's former README is docs/overview.md, which the wiki uses as its front page. Edit docs/, not this file. -->
 # Unity.Rea.Incognito
 
+<!-- mindattic:showcase -->
+**[&#9654; Watch the tour and see screenshots on mindattic.com](https://mindattic.com/projects/unity-rea-incognito/)**
+<!-- /mindattic:showcase -->
+
 Reverse-engineered rebuild in Unity 6 of Incognito, a 2013 GameMaker point-and-click stealth prototype: a close, intimate camera, eyeball-tracking cursor, and a Shadowrun-flavored hacking console.
 
 ## [Read the documentation &rarr;](https://mindattic.com/wiki/docs/index.php?title=Unity.Rea.Incognito)
