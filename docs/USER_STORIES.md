@@ -138,3 +138,12 @@ _Nothing recorded yet._
 | U.INC-T97 | 2026-12-03 | chore | closed | Commit the regenerated docs/USER_STORIES.md before the workspace reset (MAT-T541) | 4cad970 |
 | U.INC-T98 | 2026-12-03 | chore | open | Where a non-epic ticket filed without a parent is seated and flagged, so none enters the plan unseated; move its children to where they really belong | — |
 | U.INC-T99 | 2026-12-03 | chore | closed | Where a non-epic ticket filed without a parent is seated and flagged, so none enters the plan unseated; move its children to where they really belong | children done |
+| U.INC-T100 | 2026-12-03 | fix | closed | Use the Release folder: one flat Release deploy, no C:\Apps or Debug/Release paths (MAT-T550) | e2c9d67 |
+| U.INC-T101 | 2026-12-03 | chore | closed | Where a non-epic ticket filed without a parent is seated and flagged, so none enters the plan unseated; move its children to where they really belong | children done |
+| U.INC-T102 | 2026-12-17 | feature | closed | App icon in assets (icon.ico, icon.png, icon-1024.png), drawn by MindAttic.Agency shared/make-app-icon.ps1; part of MAT-T703 | 027fcc7 |
+| U.INC-T103 | 2026-12-17 | chore | closed | Where a non-epic ticket filed without a parent is seated and flagged, so none enters the plan unseated; move its children to where they really belong | children done |
+| U.INC-T104 | 2026-12-17 | feature | open | Intake works as one: wire its features together and prove the epic's acceptance end to end | — |
+| U.INC-T105 | 2026-12-17 | feature | closed | Player icon set to Assets/icon-1024.png (Player Settings > Icon, every Standalone size), so the built game stops showing Unity's default icon; part of MAT-T703 | 6428a6a |
+| U.INC-T106 | 2026-12-17 | chore | closed | Where a non-epic ticket filed without a parent is seated and flagged, so none enters the plan unseated; move its children to where they really belong | children done |
+| U.INC-T107 | 2026-12-18 | feature | closed | Tour flag (tour): a self-playing showcase pilot feeding GameInput through the title, Bleecher Street, the NPC, the gun, a console hack, the shop and 2nd Avenue, looping, with run.ps1 Tour; synthesized SFX for NPC shove, conversation, console on/off, hack open, reboot, overwrite, cursor mode, game start and room edge | e72fd7b |
+| U.INC-T108 | 2026-12-18 | chore | closed | Where a non-epic ticket filed without a parent is seated and flagged, so none enters the plan unseated; move its children to where they really belong | children done |
